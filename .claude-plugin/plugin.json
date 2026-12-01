@@ -1,0 +1,28 @@
+{
+  "name": "aaa",
+  "version": "0.2.0",
+  "description": "Make Claude build games at AAA quality, or as close as a small team can get: quality bar and vertical slice, game feel, animation, enemy AI, living world, lighting, audio, cinematics, UX and accessibility, performance, multiplayer and polish.",
+  "author": {
+    "name": "Brekem"
+  },
+  "homepage": "https://github.com/Brekem/AAA",
+  "repository": "https://github.com/Brekem/AAA",
+  "license": "MIT",
+  "keywords": [
+    "gamedev",
+    "aaa",
+    "game-feel",
+    "animation",
+    "game-ai",
+    "open-world",
+    "lighting",
+    "game-audio",
+    "accessibility",
+    "multiplayer",
+    "netcode",
+    "performance",
+    "unreal",
+    "unity",
+    "godot"
+  ]
+}
