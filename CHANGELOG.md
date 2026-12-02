@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.4.0 (2026-12-02)
+The owner's decisions on where the three plugins (AAA, handcrafted, pensamiento-critico) contradicted each other:
+- `features-researcher`: no fixed number of features (was 5-8, plus quotas of new and small ones); as many as are
+  worth it, never padded. No more feature-freeze stage check.
+- `production-bar` and `aaa-audit`: no feature freeze; "cut, don't thin" is about not shipping half-done features,
+  not about not proposing new ones.
+- `build-aaa` and `aaa-audit`: start on gap one without waiting for another round; batch changes and build and test
+  once, one thing at a time only to isolate a cause (matches `razonable`).
+- `aaa-audit`: how to use a `slop-audit` that ran too (evidence for the matching pillars; scales stay separate).
+- Not changed yet: the 1% low rule (within 20% of the average) vs `perf-pass`'s target; the owner hasn't decided.
+- Kept on purpose: `ux-accessibility` and handcrafted's `respect-player` (and `performance` vs `perf-pass`) overlap,
+  so each plugin works alone.
+
 ## 0.3.1 (2026-12-02)
 Devil's-advocate round over all 14 skills, plus a review by the `critico` agent:
 - `features-researcher`: reads the scorecard first and flags a weak floor; respects feature freeze (alpha/beta ideas

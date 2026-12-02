@@ -46,8 +46,10 @@ content cost? Run `aaa-audit` on it; the spread between pillars should be at mos
 
 ## 6. Production
 - Build content only with the pipeline the slice proved. Track cost per minute of content.
-- Milestones: alpha (feature complete, feature freeze), beta (content complete, bug fixing), release candidate.
-- **Cut, don't thin.** If a feature can't reach the bar in time, remove it. Thin features lower the whole game.
+- Milestones: alpha (core features in), beta (content complete, bug fixing), release candidate. New features can
+  still come in at any stage if they reach the bar before the build they ship in.
+- **Cut, don't thin.** If a feature can't reach the bar in time, remove it. Thin features lower the whole game. This
+  is about not shipping half-done features, never about not proposing new ones.
 - Weekly playtest of a full build; weekly performance capture on min spec.
 
 ## 7. What Claude does on each step

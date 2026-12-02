@@ -17,8 +17,8 @@ trendy.
 Also read the latest scorecard (`docs/quality-bar.md` from `aaa-audit`) if there is one. If a pillar the player meets
 in the first 10 minutes is far below the rest, say so first: a new feature on top of a weak floor reads as one more
 half-done thing. Still suggest features, but mark which ones can reach the bar with the team's current pipeline
-(`production-bar`: cut, don't thin). Check the stage too: after feature freeze (alpha, beta), new features go to the
-list for the next version, not into this one.
+(`production-bar`: cut, don't thin). New features are welcome at any stage; "cut, don't thin" means a feature that
+can't reach the bar doesn't ship half-done, not that it isn't suggested.
 
 ## 2. Search in four directions (web search and fetch)
 1. **Recent and upcoming games in the genre and next to it** (last 12-24 months): patch notes, reviews, GDC and
@@ -42,9 +42,9 @@ For each candidate, write a one-line pitch in the player's terms ("You can...", 
 - **Risk:** what could break or bloat; how to test it cheaply first (a prototype, a greybox, one character).
 
 ## 4. Suggest
-Give 5-8 features, ranked. Aim for at least two **new** ones and at least one **small** one that can ship this week,
-but never relabel a proven idea as new or pad the list to hit the count; if the search found only one new idea, say
-so:
+Give as many features as are worth it, ranked; there is no fixed number. Include **new** ones and a **small** one
+that can ship this week when the search finds them, but never relabel a proven idea as new or pad the list to look
+long; if the search found only one new idea, say so:
 ```
 **Feature**: one-line pitch.
 **Example**: "Neighbors remember the last thing you did for them and greet you with it" - not "better NPCs".

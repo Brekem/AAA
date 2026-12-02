@@ -32,7 +32,8 @@ raising the ceiling, and cut scope before shipping something at half quality.
 5. **Compare to the benchmarks** in `references/case-studies.md`. Borrow techniques and standards, never content: no
    copied characters, maps, names, music, UI or recognizable look.
 6. **Write the plan**: top five gaps, each with the skill that fixes it, the concrete change, how it will be measured,
-   and the cost. Then offer to start on item one.
+   and the cost. Then start on item one without waiting (things that cost money, downloads or accounts still need
+   the owner's OK).
 
 ## Report
 
@@ -54,7 +55,10 @@ Verdict: <prototype / indie / AA / near-AAA, and the one reason>
 ## Rules
 - Be specific: "the jump has 9 frames of startup and no landing squash (frames 0412-0421)", not "movement feels off".
 - Consistency beats peaks. Lift the weakest pillar before polishing the strongest.
-- Recommend cutting a feature over shipping it at half quality.
+- Recommend cutting a feature over shipping it at half quality. That is about half-done features, not new ones: the
+  audit never freezes features or tells the owner to stop adding them.
+- If a `slop-audit` (handcrafted) ran too, use its findings as evidence for the matching pillars (visuals, audio, UX,
+  cohesion). Keep both scales as they are; don't convert one into the other.
 - Do not promise "AAA" from a single pass. Say where the game is, what moves it up one level, and what is out of reach
   for the team's size.
 - Fix skills: `production-bar`, `game-feel`, `animation`, `enemy-ai`, `living-world`, `visual-fidelity`, `audio`,

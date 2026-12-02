@@ -27,7 +27,7 @@ pilar más débil y lo sube.
 | `cinematics` | Lenguaje de planos, actuación, transiciones sin cortes, diálogo reactivo |
 | `ux-accessibility` | UI coherente con el mundo, tutoriales, base de accesibilidad de 60+ opciones con presets |
 | `performance` | Presupuesto por frame, 1% lows, tirones por shaders y streaming, escaladores, benchmarks |
-| `features-researcher` | Busca en internet features nuevas, lo que piden los jugadores y lo que nadie ha hecho; sugiere 5-8 con fuentes, encaje, costo y riesgo |
+| `features-researcher` | Busca en internet features nuevas, lo que piden los jugadores y lo que nadie ha hecho; sugiere las que valgan la pena (sin número fijo) con fuentes, encaje, costo y riesgo |
 | `polish` | Interacciones completas, costuras visuales, partidas guardadas robustas, triage de bugs, playtests |
 
 Agente: `aaa-critic`, un crítico exigente con ojos frescos.

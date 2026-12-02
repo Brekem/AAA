@@ -28,7 +28,7 @@ A small team can feel AAA inside a small scope. This plugin measures the bar, fi
 | `cinematics` | Shot language, performance, seamless transitions, reactive dialogue |
 | `ux-accessibility` | World-consistent UI, onboarding, 60+-option accessibility baseline with presets |
 | `performance` | Frame budgets, 1% lows, shader and traversal stutter, upscalers, benchmarks |
-| `features-researcher` | Searches the web for new features, what players ask for and what nobody has done; suggests 5-8 with sources, fit, cost and risk |
+| `features-researcher` | Searches the web for new features, what players ask for and what nobody has done; suggests as many as are worth it (no fixed number) with sources, fit, cost and risk |
 | `polish` | Interaction completeness, seams, save robustness, bug triage, playtests |
 
 Agent: `aaa-critic`, a demanding fresh-eyes reviewer.
