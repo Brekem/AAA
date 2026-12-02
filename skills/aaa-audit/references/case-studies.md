@@ -71,6 +71,7 @@ Borrow: lighting quality first, reactive crowds, small physical details that sel
 - Kotaku, RDR2 NPC critique: https://kotaku.com/red-dead-redemption-2s-puppet-like-npcs-make-its-world-1830081078
 - TechRadar, GTA VI NPC team and 600,000 animations: https://techradar.com/gaming/rockstar-reveals-it-built-a-gta-6-team-that-focused-solely-on-creating-more-realistic-npcs-with-over-600-000-animations-twice-as-many-as-red-dead-redemption-2-had
 - Al Jazeera, GTA VI launch and reviews: https://www.aljazeera.com/news/2026/11/19/grand-theft-auto-vi-launches-to-rave-reviews-after-13-year-wait
+- VGC, Rockstar confirms GTA VI runs at 30 fps on consoles: https://www.videogameschronicle.com/news/gta-6-is-confirmed-to-be-30-frames-per-second-at-launch-no-performance-mode-at-launch/
 - Digital Foundry analysis via Notebookcheck: https://www.notebookcheck.net/GTA-6-launch-trailer-analysis-praises-performance-boost-denying-PS5-resolution-downgrade.1426190.0.html
 - Unity glossary, AAA games: https://unity.com/glossary/aaa-games
 - Derek Mattson, "A Second Shot", GDC 2024 notes: https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Mattson_Derek_ASecondShot_Notes.pdf

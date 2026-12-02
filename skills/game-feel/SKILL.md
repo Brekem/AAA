@@ -55,7 +55,7 @@ shot accurate; reload animation that shows the mechanism; ADS transition under 0
 - Expose every number as data (curves, structs, config), not hard-coded. Build a debug panel to tweak live.
 - Change one thing, then the owner plays 2 minutes and says how it felt (Claude can't feel it). Keep a
   `docs/feel-log.md` with values, the owner's notes and why.
-- Compare side by side with a reference you respect (play it, don't copy its values blindly).
+- Compare side by side with a reference you respect (the owner plays both; Claude compares captures and frame counts; don't copy its values blindly).
 
 ## Engine notes
 - Unreal: Character Movement Component (MaxAcceleration, BrakingDeceleration, GroundFriction, AirControl), Spring Arm

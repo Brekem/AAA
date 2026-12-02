@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.3.1 (2026-12-02)
+Devil's-advocate round over all 14 skills, plus a review by the `critico` agent:
+- `features-researcher`: reads the scorecard first and flags a weak floor; respects feature freeze (alpha/beta ideas
+  go to the next version); novelty is "new as far as these searches show", never "nobody has ever done it"; no padding
+  to hit the "two new" target; new "Reaches the bar?" field and a concrete example.
+- `aaa-critic`: no longer claims to have played the benchmarks; judges feel only from evidence.md material.
+- `/build-aaa`: builds on the project's existing pillars or plan before writing new ones.
+- `game-feel`: side-by-side comparison says who plays (the owner) and what Claude compares.
+- GTA VI 30 fps console target now has a source (VGC); manifests mention feature research.
+- Kept as is (checked): GTA VI 30 fps statement, TLOU Part II 60+ options, the other skills. Still open: "several
+  reviews" on Arc Raiders' sound and voices rests on one cited review.
+
 ## 0.3.0
 - New `features-researcher` skill: researches new features on the web (recent games, player wishes, new tech,
   what nobody has shipped) and suggests them with sources, fit, cost and risk.
