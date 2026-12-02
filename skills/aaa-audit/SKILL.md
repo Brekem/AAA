@@ -58,4 +58,4 @@ Verdict: <prototype / indie / AA / near-AAA, and the one reason>
 - Do not promise "AAA" from a single pass. Say where the game is, what moves it up one level, and what is out of reach
   for the team's size.
 - Fix skills: `production-bar`, `game-feel`, `animation`, `enemy-ai`, `living-world`, `visual-fidelity`, `audio`,
-  `cinematics`, `ux-accessibility`, `performance`, `polish`, `multiplayer`.
+  `cinematics`, `ux-accessibility`, `performance`, `polish`, `multiplayer`. To grow the game after a version is done: `features-researcher`.

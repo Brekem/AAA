@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0
+- New `features-researcher` skill: researches new features on the web (recent games, player wishes, new tech,
+  what nobody has shipped) and suggests them with sources, fit, cost and risk.
+
 ## 0.2.0
 - New `multiplayer` skill; 13th pillar (online, N/A for single-player); core loop and economy in `production-bar`;
   localization in `ux-accessibility`; platform certification in `polish`.

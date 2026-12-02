@@ -1,0 +1,54 @@
+---
+name: features-researcher
+description: Research new game features on the internet - what recent and upcoming games are doing, what players keep asking for, what tech just became possible, and ideas nobody has shipped yet - then suggest the best ones for this game with sources, fit to its pillars, cost and risk. Use when asked for "features nuevas", "qué más le podemos meter", "lo que nadie ha hecho", "ideas", "cómo hacerlo más grande", after a version is marked done, or when planning the next round. Suggests; the owner decides.
+---
+
+# Features researcher
+
+A game that stops growing stops being interesting. This skill finds features worth adding: proven ones the game is
+missing, fresh ones from recent releases, and things nobody has shipped yet. It suggests; the owner decides what goes
+in.
+
+## 1. Know the game first
+Read the project's plan, pillars and current state (design docs, notes, quality bar). Write in two lines: the fantasy,
+the core loop, and what the player does in the first hour. Features are judged against this, not against what is
+trendy.
+
+## 2. Search in four directions (web search and fetch)
+1. **Recent and upcoming games in the genre and next to it** (last 12-24 months): patch notes, reviews, GDC and
+   developer talks, "what made X great" analyses. What mechanic got praised?
+2. **What players ask for and never get:** reviews ("I wish..."), forums, Reddit, Steam discussions, wishlists of
+   features in comparable games. Unmet wishes are the best features.
+3. **New tech that makes something possible now:** engine releases (what's new in the engine version the project
+   uses), local AI, physics, procedural tools, hardware features. "Possible this year, impossible two years ago."
+4. **What nobody has done:** combine the game's own strengths into something no game ships (its setting, its systems,
+   its AI characters). Search to check it really doesn't exist; if something close exists, say what it is and how
+   this would differ.
+Read the sources you cite. Note the date: prefer recent.
+
+## 3. Turn findings into features
+For each candidate, write a one-line pitch in the player's terms ("You can...", "The town remembers..."). Then score:
+- **Fun / wow:** does it create stories players tell? (1-5)
+- **Fit:** which pillar it feeds; does it make the core loop deeper rather than wider? (1-5)
+- **Novelty:** proven (others do it well), fresh (few do it), or new (nobody does it, with the search that shows it).
+- **Cost:** small (days), medium (weeks), large (months), and what it needs (art, voice, downloads, money).
+- **Risk:** what could break or bloat; how to test it cheaply first (a prototype, a greybox, one character).
+
+## 4. Suggest
+Give 5-8 features, ranked, at least two of them **new** (nobody has done it) and at least one **small** that can ship
+this week:
+```
+**Feature**: one-line pitch.
+**Why it's good**: what players feel; the evidence (links, dates).
+**Novelty**: proven / fresh / new (what you searched to know).
+**Fit**: pillar it feeds.
+**Cost and risk**: size, what it needs, cheapest test.
+```
+Recommend which one to do first and why. Save the list in the project (e.g. `docs/ideas.md`) so ideas aren't lost.
+
+## Rules
+- Suggest freely: growing the game is the point. The owner decides what goes in and when.
+- Borrow mechanics and ideas, never content: no copying another game's characters, story, maps, names, art or music.
+- Say what each feature needs that costs money, downloads or accounts; those need the owner's OK.
+- Don't pad the list: five strong ideas beat twenty weak ones.
+- One idea the owner already rejected doesn't come back unless something new changes it.
