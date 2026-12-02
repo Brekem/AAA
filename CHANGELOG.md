@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.1 (2026-12-02)
+The owner's decision on the 1% low ("even first"), same wording as handcrafted's `perf-pass`:
+- `performance`: the target is met when the 1% low reaches it and stays within 20% of the average; only then is the
+  leftover spent on visuals, re-measuring so neither condition breaks. A high average with uneven lows is a pacing
+  problem, not headroom.
+- `aaa-audit` (pillar 10, score 4): 1% lows at the target and within 20% of the average, pointing to the same rule.
+
 ## 0.4.0 (2026-12-02)
 The owner's decisions on where the three plugins (AAA, handcrafted, pensamiento-critico) contradicted each other:
 - `features-researcher`: no fixed number of features (was 5-8, plus quotas of new and small ones); as many as are

@@ -52,7 +52,8 @@ are common targets, not standards. Each pillar names the skill that fixes it.
 
 ## 10. Performance (`performance`)
 - 2: average FPS fine on the dev machine; shader stutter on first sight; traversal hitches.
-- 4: stable frame pacing at the target on min spec; 1% lows within 20% of the average; precompiled shaders with a
+- 4: stable frame pacing at the target on min spec; 1% lows at the target and within 20% of the average (same rule
+  as `performance` and handcrafted's `perf-pass`: even first, visuals only with what's left); precompiled shaders with a
   progress bar; streaming without hitches; settings that apply immediately.
 
 ## 11. Stability and polish (`polish`)

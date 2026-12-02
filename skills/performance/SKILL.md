@@ -17,6 +17,11 @@ At 60 fps you have 16.6 ms. Split it: game thread, render thread, GPU, with head
 system (AI, animation, physics, UI, audio) and per asset class (triangles, texture memory, draw calls, materials).
 Keep the budget in `docs/perf-budget.md`.
 
+**Even first:** the target is met when the 1% low reaches it *and* stays within 20% of the average (1% low >=
+0.8 x average). Only then is the leftover a visual budget, and spending it must not break either condition.
+Re-measure after each visual step and stop before either condition breaks. A high average with 1% lows more than 20%
+below it is a pacing problem (hitches, streaming, shaders), not headroom.
+
 ## 3. Repeatable benchmark
 - A fixed camera path through the heaviest areas (dense town, combat, streaming boundaries, vehicles), same seed and
   time of day, two laps (first catches first-time hitches).
